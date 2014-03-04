@@ -5,14 +5,19 @@
 
 Each script (except init) should check if init was run.
 
+Timestamp file (csv):
 
-Timestamp file :
+    "stage1",timestamp1
+    "stage2",timestamp2
+    "end",timestamp3
+
+Timestamp file (xml):
 
     <timestamps>
       <timestamp stage="stage1">timestamp1</timestamp>`
       <timestamp stage="stage2">timestamp2</timestamp>
       <timestamp stage="end">timestamp3</timestamp>
-    </timestamps>`
+    </timestamps>
 
 Trend file (output of analysis):
 
