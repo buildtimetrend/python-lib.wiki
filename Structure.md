@@ -22,16 +22,16 @@ Timestamp file (xml):
 Trend file (output of analysis):
 
     <builds>
-      <build id="build1">
+      <build id="1">
          <stages>
-           <stage id="stage1" duration="value1_1" />
-           <stage id="stage2" duration="value1_2" />
+           <stage name="stage1" duration="value1_1" />
+           <stage name="stage2" duration="value1_2" />
          </stages>
       </build>
-      <build id="build2">
+      <build id="2">
          <stages>
-           <stage id="stage1" duration="value2_1" />
-           <stage id="stage2" duration="value2_2" />
+           <stage name="stage1" duration="value2_1" />
+           <stage name="stage2" duration="value2_2" />
          </stages>
       </build>
     <builds>
