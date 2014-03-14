@@ -14,7 +14,7 @@ Timestamp file (csv):
 Timestamp file (xml):
 
     <timestamps>
-      <timestamp stage="stage1">timestamp1</timestamp>`
+      <timestamp stage="stage1">timestamp1</timestamp>
       <timestamp stage="stage2">timestamp2</timestamp>
       <timestamp stage="end">timestamp3</timestamp>
     </timestamps>
