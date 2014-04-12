@@ -1,5 +1,5 @@
 - init : sets required variables (logfile name, root-dir, ...)
-- timestamp : logs a timestamp (to a file)
+- timestamp : logs a timestamp (to a file) (combine efforts with https://github.com/travis-ci/travis-build/pull/199 ?)
 - analyse : calculates time spent between timestamps (lxml -> http://lxml.de/tutorial.html)
 - generate_trend : create a trend from analysis results (current and previous) -> matplotlib : [example](http://matplotlib.org/examples/pylab_examples/stackplot_demo.html), [api doc](http://matplotlib.org/api/pyplot_api.html)
 
