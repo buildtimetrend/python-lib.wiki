@@ -16,7 +16,7 @@ var jobAverageTotalBuildtime = new Keen.Metric(jobTotalBuildtime, {
   targetProperty: "result",
 });
 ```
-or stack them : 
+or nest them : 
 ```JavaScript
 var jobAverageTotalBuildtime = new Keen.Metric("build_stages", {
   analysisType: "average",
