@@ -31,6 +31,8 @@ var jobAverageTotalBuildtime = new Keen.Metric("build_stages", {
 });
 ```
 The only workaround I see so far is to insert to the result of `jobTotalBuildtime` as a new event collection and use that event collection as the basis for the 'average' query.
+
 5. Can the result of a query (data analysis/chart generation) be cached? Or should 'saved queries' functionility be used for the purpose of optimizing query request/execetion?
 I noticed that when I update my page and the data wasn't changed, there is a 'data not changed' return value of the API request (or is this handled by the keen.io client)
+
 6. Can a saved query be parameterized? Fe. I have a set of queries, but I want to change timeframe and interval. Should I create saved queries for each query `n` and each timeframe/interval `m` combination, resulting in `n` x `m` saved queries. Or could I create `n` saved queries, with an added parameter for the timeframe/interval?
