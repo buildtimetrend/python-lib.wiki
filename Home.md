@@ -1,4 +1,4 @@
-# Build time graph example
+# Build time trend example
 [![Graphs generated with Keen.io API](http://ruleant.github.io/buildtime-trend/images/screenshot_buildtimetrend_16jun2014.png)](http://ruleant.github.io/buildtime-trend/buildtime-trend/)
 Click the image for recently generated trends.
 
