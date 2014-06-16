@@ -1,9 +1,9 @@
-# Build time graph
-![](http://ruleant.github.io/buildtime-trend/images/screenshot_buildtimetrend_16jun2014.png)
+# Build time graph example
+[![Graphs generated with Keen.io API](http://ruleant.github.io/buildtime-trend/images/screenshot_buildtimetrend_16jun2014.png)](http://ruleant.github.io/buildtime-trend/buildtime-trend/)
+Click the image for a recently generated graph.
 
 # More build stats
 
-* [Graphs generated with Keen.io API](http://ruleant.github.io/buildtime-trend/buildtime-trend/)
 * [scribu](http://scribu.github.io/travis-stats/#ruleant/buildtime-trend)
 
 # Contact
