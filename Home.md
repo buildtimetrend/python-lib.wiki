@@ -1,5 +1,5 @@
 # Build time graph
-![](http://ruleant.github.io/buildtime-trend/buildtime-trend/trend.png)
+![](http://ruleant.github.io/buildtime-trend/images/screenshot_buildtimetrend_16jun2014.png)
 
 # More build stats
 
