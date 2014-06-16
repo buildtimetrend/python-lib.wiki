@@ -1,0 +1,15 @@
+Buildtime trend was created by the efforts of :
+
+## Developers
+
+* [Dieter Adriaenssens](https://github.com/ruleant)
+
+# Acknowledgements
+
+Thanks to several hosting services :
+
+* [Github](https://github.com) : hosting the git repo, wiki, issue tracker and webpage
+* [Travis CI](https://travis-ci.org) : Continuous integration service, building and testing every commit
+* [Coveralls](https://coveralls.io/) : publishing test coverage
+* [Landscape.io](https://landscape.io/) : static code analysis, guarding the code quality
+* [Keen.io](https://keen.io/) : for storing, analysing and visualising the build time data
