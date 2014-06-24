@@ -35,3 +35,12 @@ Trend file (output of analysis):
          </stages>
       </build>
     <builds>
+
+# build properties
+
+- platform (local, travis, shippable, ...)
+- language (java, C, python, php, ...)
+- framework (spring, android, django, ...)
+- buildtool (make, ant, maven, gradle, ...)
+- repo
+- commit
