@@ -8,4 +8,4 @@ Click the image for recently generated trends.
 
 # Contact
 
-Follow us on [Twitter](https://twitter.com/buildtime_trend) and [Ohloh](https://www.ohloh.net/p/buildtime-trend).
+Follow us on [Twitter](https://twitter.com/buildtime_trend) and [OpenHub](https://www.openhub.net/p/buildtime-trend).
