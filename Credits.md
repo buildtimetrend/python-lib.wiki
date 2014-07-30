@@ -12,4 +12,5 @@ Thanks to several hosting services :
 * [Travis CI](https://travis-ci.org) : Continuous integration service, building and testing every commit
 * [Coveralls](https://coveralls.io/) : publishing test coverage
 * [Landscape.io](https://landscape.io/) : static code analysis, guarding the code quality
+* [Scrutinizer CI](https://scrutinizer-ci.com/) : static code analysis, guarding the code quality
 * [Keen.io](https://keen.io/) : for storing, analysing and visualising the build time data
