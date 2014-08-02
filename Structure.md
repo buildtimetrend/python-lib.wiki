@@ -9,13 +9,13 @@ Each script (except init) should check if init was run.
 
 # Files and data structures
 
-- Timestamp file (`timestamps.csv`):
+## Timestamp file (`timestamps.csv`):
 
     "stage1",timestamp1
     "stage2",timestamp2
     "end",timestamp3
 
-- Data file in `native` mode, output of `analysis.sh` (`trends/buildtimes.xml`) :
+## Data file in `native` mode, output of `analysis.sh` (`trends/buildtimes.xml`) :
 
     <builds>
       <build
@@ -37,8 +37,8 @@ Each script (except init) should check if init was run.
       ...
     <builds>
 
-- Data structures in `keen` mode, logged by `analysis.sh`
-  - Event collection `build_stages` :
+## Data structures in `keen` mode, logged by `analysis.sh`
+### Event collection `build_stages` :
 
 {
     "buildtime_trend": {
@@ -82,7 +82,7 @@ Each script (except init) should check if init was run.
 - **started_at** : timestamp when build started _(since version 0.1)_
 - **ci_platform** : Continuous integration platform : travis, local, ... _(since version 0.1)_
 
-Future properties :
+## Future properties :
 
 - **language** : java, C, python, php, ... _(not implemented yet)_
 - **language version** : openJDK 7, Python 2.7, PHP 5.5, ... _(not implemented yet)_
