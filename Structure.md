@@ -5,13 +5,13 @@
 
 Each script (except init) should check if init was run.
 
-Timestamp file (csv):
+Timestamp file (`timestamps.csv`):
 
     "stage1",timestamp1
     "stage2",timestamp2
     "end",timestamp3
 
-Trend xml file (output of analysis), `native` mode :
+`native` mode, trend xml file, output of `analysis.sh` (`trends/buildtimes.xml`) :
 
     <builds>
       <build
