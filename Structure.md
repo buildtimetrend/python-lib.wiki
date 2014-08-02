@@ -67,10 +67,10 @@ Sent to Keen.io by `analysis.sh`.
             "ci_platform": "travis"
         },
         "stage": {
-            "name": "test"
+            "name": "test",
             "finished_at": "2014-08-01T15:58:35",
             "started_at": "2014-08-01T15:57:36",
-            "duration": 59,
+            "duration": 59
         }
     }    
 
