@@ -35,13 +35,15 @@ Trend xml file (output of analysis), native mode :
 
 # Build properties
 
-- **repo**          # repo name _(since version 0.1)_
-- **build**         # build id _(since version 0.1)_
-- **job**           # job id _(since version 0.1)_
-- **result**        # build result : passed, failed _(since version 0.1)_
-- **branch**        # repo branch _(since version 0.1)_
-- **started_at**    # timestamp when build started _(since version 0.1)_
-- **ci_platform**   # Continuous integration platform : travis, local, ... _(since version 0.1)_
+- **repo** : repo name _(since version 0.1)_
+- **build** : build id _(since version 0.1)_
+- **job** : job id _(since version 0.1)_
+- **result** : build result : passed, failed _(since version 0.1)_
+- **branch** : repo branch _(since version 0.1)_
+- **started_at** : timestamp when build started _(since version 0.1)_
+- **ci_platform** : Continuous integration platform : travis, local, ... _(since version 0.1)_
+
+Future properties
 
 - **language** : java, C, python, php, ... _(not implemented yet)_
 - **language version** : openJDK 7, Python 2.7, PHP 5.5, ... _(not implemented yet)_
