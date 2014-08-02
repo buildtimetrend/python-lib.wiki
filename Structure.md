@@ -11,7 +11,7 @@ Timestamp file (`timestamps.csv`):
     "stage2",timestamp2
     "end",timestamp3
 
-Data file `native` mode, output of `analysis.sh` (`trends/buildtimes.xml`) :
+Data file in `native` mode, output of `analysis.sh` (`trends/buildtimes.xml`) :
 
     <builds>
       <build
