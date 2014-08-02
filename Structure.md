@@ -74,6 +74,51 @@ Sent to Keen.io by `analysis.sh`.
         }
     }    
 
+### Event collection `builds` :
+
+    {
+        "buildtime_trend": {
+            "project_name": "ruleant/buildtime-trend",
+            "version": "0.1",
+            "schema_version": "1"
+        },
+        "keen": {
+            "timestamp": "2014-08-02T13:58:00.528Z",
+            "created_at": "2014-08-02T13:58:00.528Z",
+            "id": "53dcee6873f4bb3f9d02c519"
+        },
+        "build": {
+            "repo": "ruleant/buildtime-trend",
+            "branch": "master",
+            "build": "196",
+            "job": "196.1",
+            "result": "passed",
+            "started_at": "2014-08-02T13:56:34Z",
+            "duration": 83,
+            "ci_platform": "travis",
+            "stages": [
+                {
+                     "name": "install",
+                     "started_at": "2014-08-02T13:56:36",
+                     "finished_at": "2014-08-02T13:57:53",
+                     "duration": 77
+                },
+                {
+                     "name": "tests",
+                     "started_at": "2014-08-02T13:57:53",
+                     "finished_at": "2014-08-02T13:57:55",
+                     "duration": 2
+                },
+                {
+                     "name": "coveralls",
+                     "started_at": "2014-08-02T13:57:55",
+                     "finished_at": "2014-08-02T13:57:59",
+                     "duration": 4                  
+                 }
+            ]
+        }
+    }    
+
 # Build/job properties
 
 - **repo** : repo name _(since version 0.1 : native, keen)_
