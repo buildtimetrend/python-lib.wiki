@@ -9,13 +9,16 @@ Each script (except init) should check if init was run.
 
 # Files and data structures
 
-## Timestamp file (`timestamps.csv`):
+## Timestamp file
+
+filename : `timestamps.csv`
 
     "stage1",timestamp1
     "stage2",timestamp2
     "end",timestamp3
 
-## Data file in `native` mode, output of `analysis.sh` (`trends/buildtimes.xml`) :
+## Data file in `native` mode
+Output of `analysis.sh`, filename : `trends/buildtimes.xml` :
 
     <builds>
       <build
@@ -37,49 +40,50 @@ Each script (except init) should check if init was run.
       ...
     <builds>
 
-## Data structures in `keen` mode, logged by `analysis.sh`
+## Data structures in `keen` mode
+Sent to Keen.io by `analysis.sh`.
 ### Event collection `build_stages` :
 
-{
-    "buildtime_trend": {
-        "project_name": "ruleant/getback_gps",
-        "version": "0.1",
-        "schema_version": "1"
-    },
-    "keen": {
-        "timestamp": "2014-08-01T15:58:37.920Z",
-        "created_at": "2014-08-01T15:58:37.920Z",
-        "id": "53dbb92de8617004ebf77863"
-    },
-    "build": {
-        "result": "passed",
-        "finished_at": "2014-08-01T15:58:35",
-        "repo": "ruleant/getback_gps",
-        "job": "412.2",
-        "build": "412",
-        "branch": "test_btt_release",
-        "duration": 299,
-        "started_at": "2014-08-01T15:52:11Z",
-        "ci_platform": "travis"
-    },
-    "stage": {
-        "duration": 59,
-        "finished_at": "2014-08-01T15:58:35",
-        "started_at": "2014-08-01T15:57:36",
-        "name": "test"
-    }
-}    
+    {
+        "buildtime_trend": {
+            "project_name": "ruleant/getback_gps",
+            "version": "0.1",
+            "schema_version": "1"
+        },
+        "keen": {
+            "timestamp": "2014-08-01T15:58:37.920Z",
+            "created_at": "2014-08-01T15:58:37.920Z",
+            "id": "53dbb92de8617004ebf77863"
+        },
+        "build": {
+            "repo": "ruleant/getback_gps",
+            "branch": "test_btt_release",
+            "build": "412",
+            "job": "412.2",
+            "result": "passed",
+            "started_at": "2014-08-01T15:52:11Z",
+            "finished_at": "2014-08-01T15:58:35",
+            "duration": 299,
+            "ci_platform": "travis"
+        },
+        "stage": {
+            "name": "test"
+            "finished_at": "2014-08-01T15:58:35",
+            "started_at": "2014-08-01T15:57:36",
+            "duration": 59,
+        }
+    }    
 
-
-
-# Build properties
+# Build/job properties
 
 - **repo** : repo name _(since version 0.1)_
+- **branch** : repo branch _(since version 0.1)_
 - **build** : build id _(since version 0.1)_
 - **job** : job id _(since version 0.1)_
 - **result** : build result : passed, failed _(since version 0.1)_
-- **branch** : repo branch _(since version 0.1)_
 - **started_at** : timestamp when build started _(since version 0.1)_
+- **finished_at** : timestamp when build finished _(since version 0.1)_
+- **duration** : build duration [sec] _(since version 0.1)_
 - **ci_platform** : Continuous integration platform : travis, local, ... _(since version 0.1)_
 
 ## Future properties :
