@@ -40,7 +40,8 @@ Trend file (output of analysis):
 
 - platform (local, travis, shippable, ...)
 - language (java, C, python, php, ...)
-- framework (spring, android, django, ...)
+- language version (openJDK 7, Python 2.7, PHP 5.5, ...)
+- framework (Spring, Android, Django, ...)
 - buildtool (make, ant, maven, gradle, ...)
 - repo
 - commit
