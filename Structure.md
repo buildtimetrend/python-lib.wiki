@@ -15,18 +15,21 @@ Trend xml file (output of analysis), native mode :
 
     <builds>
       <build
-          repo="ruleant/buildtime-trend"
-          build="1"
-          job="1.1"
-          result="passed"
-          branch="master"
-          started_at="2014-07-25T14:03:51Z"
-          ci_platform="travis">
+          repo="ruleant/buildtime-trend"    # repo name
+          build="1"                         # build id
+          job="1.1"                         # job id
+          result="passed"                   # build result : passed, failed
+          branch="master"                   # repo branch
+          started_at="2014-07-25T14:03:51Z" # timestamp when build started
+          ci_platform="travis">             # Continuous integration platform : travis, local, ...
          <stages>
-           <stage name="stage1" duration="value2_1" />
-           <stage name="stage2" duration="value2_2" />
+           <stage
+               name="stage1"                # stage name
+               duration="value2_1" />       # stage duration [sec]
+           ...
          </stages>
       </build>
+      ...
     <builds>
 
 # build properties
