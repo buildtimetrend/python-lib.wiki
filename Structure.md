@@ -76,15 +76,15 @@ Sent to Keen.io by `analysis.sh`.
 
 # Build/job properties
 
-- **repo** : repo name _(since version 0.1)_
-- **branch** : repo branch _(since version 0.1)_
-- **build** : build id _(since version 0.1)_
-- **job** : job id _(since version 0.1)_
-- **result** : build result : passed, failed _(since version 0.1)_
-- **started_at** : timestamp when build started _(since version 0.1)_
-- **finished_at** : timestamp when build finished _(since version 0.1)_
-- **duration** : build duration [sec] _(since version 0.1)_
-- **ci_platform** : Continuous integration platform : travis, local, ... _(since version 0.1)_
+- **repo** : repo name _(since version 0.1 : native, keen)_
+- **branch** : repo branch _(since version 0.1 : native, keen)_
+- **build** : build id _(since version 0.1 : native, keen)_
+- **job** : job id _(since version 0.1 : native, keen)_
+- **result** : build result : passed, failed _(since version 0.1 : native, keen)_
+- **started_at** : timestamp when build started _(since version 0.1 : native, keen)_
+- **finished_at** : timestamp when build finished _(since version 0.1 : keen)_
+- **duration** : build duration [sec] _(since version 0.1 : keen)_
+- **ci_platform** : Continuous integration platform : travis, local, ... _(since version 0.1 : native, keen)_
 
 ## Future properties :
 
