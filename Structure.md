@@ -15,30 +15,36 @@ Trend xml file (output of analysis), native mode :
 
     <builds>
       <build
-          repo="ruleant/buildtime-trend"    # repo name _(since version 0.1)_
-          build="1"                         # build id _(since version 0.1)_
-          job="1.1"                         # job id _(since version 0.1)_
-          result="passed"                   # build result : passed, failed _(since version 0.1)_
-          branch="master"                   # repo branch _(since version 0.1)_
-          started_at="2014-07-25T14:03:51Z" # timestamp when build started _(since version 0.1)_
+          repo="ruleant/buildtime-trend"    # repo name (since version 0.1)
+          build="1"                         # build id (since version 0.1)
+          job="1.1"                         # job id (since version 0.1)
+          result="passed"                   # build result : passed, failed (since version 0.1)
+          branch="master"                   # repo branch (since version 0.1)
+          started_at="2014-07-25T14:03:51Z" # timestamp when build started (since version 0.1)
           ci_platform="travis">             # Continuous integration platform : 
-                                            #   travis, local, ... _(since version 0.1)_
+                                            #   travis, local, ... (since version 0.1)
          <stages>
            <stage
-               name="stage1"                # stage name _(since version 0.1)_
-               duration="value2_1" />       # stage duration [sec] _(since version 0.1)_
+               name="stage1"                # stage name (since version 0.1)
+               duration="value2_1" />       # stage duration [sec] (since version 0.1)
            ...
          </stages>
       </build>
       ...
     <builds>
 
-# build properties
+# Build properties
 
-- platform (local, travis, shippable, ...)
-- language (java, C, python, php, ...)
-- language version (openJDK 7, Python 2.7, PHP 5.5, ...)
-- framework (Spring, Android, Django, ...)
-- buildtool (make, ant, maven, gradle, ...)
-- repo
-- commit
+- repo          # repo name _(since version 0.1)_
+- build         # build id _(since version 0.1)_
+- job           # job id _(since version 0.1)_
+- result        # build result : passed, failed _(since version 0.1)_
+- branch        # repo branch _(since version 0.1)_
+- started_at    # timestamp when build started _(since version 0.1)_
+- ci_platform   # Continuous integration platform : travis, local, ... _(since version 0.1)_
+
+- language : java, C, python, php, ... _(not implemented yet)_
+- language version : openJDK 7, Python 2.7, PHP 5.5, ... _(not implemented yet)_
+- framework : Spring, Android, Django, ... _(not implemented yet)_
+- buildtool : make, ant, maven, gradle, ... _(not implemented yet)_
+- commit _(not implemented yet)_
