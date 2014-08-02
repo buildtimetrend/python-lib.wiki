@@ -43,7 +43,7 @@ Trend xml file (output of analysis), native mode :
 - **started_at** : timestamp when build started _(since version 0.1)_
 - **ci_platform** : Continuous integration platform : travis, local, ... _(since version 0.1)_
 
-Future properties
+Future properties :
 
 - **language** : java, C, python, php, ... _(not implemented yet)_
 - **language version** : openJDK 7, Python 2.7, PHP 5.5, ... _(not implemented yet)_
