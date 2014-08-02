@@ -93,3 +93,11 @@ Sent to Keen.io by `analysis.sh`.
 - **framework** : Spring, Android, Django, ... _(not implemented yet)_
 - **buildtool** : make, ant, maven, gradle, ... _(not implemented yet)_
 - **commit** _(not implemented yet)_
+
+
+# Stage properties
+
+- **name** : stage name _(since version 0.1 : native, keen)_
+- **started_at** : timestamp when build started _(since version 0.1 : keen)_
+- **finished_at** : timestamp when build finished _(since version 0.1 : keen)_
+- **duration** : build duration [sec] _(since version 0.1 : keen)_
