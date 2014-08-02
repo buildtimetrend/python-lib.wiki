@@ -11,31 +11,22 @@ Timestamp file (csv):
     "stage2",timestamp2
     "end",timestamp3
 
-Timestamp file (xml):
-
-    <timestamps>
-      <timestamp stage="stage1">timestamp1</timestamp>
-      <timestamp stage="stage2">timestamp2</timestamp>
-      <timestamp stage="end">timestamp3</timestamp>
-    </timestamps>
-
-Trend file (output of analysis):
+Trend xml file (output of analysis), native mode :
 
     <builds>
-      <build id="1">
-         <stages>
-           <stage name="stage1" duration="value1_1" />
-           <stage name="stage2" duration="value1_2" />
-         </stages>
-      </build>
-      <build id="2">
+      <build
+          repo="ruleant/buildtime-trend"
+          build="1"
+          job="1.1"
+          result="passed"
+          branch="master"
+          started_at="2014-07-25T14:03:51Z"
+          ci_platform="travis">
          <stages>
            <stage name="stage1" duration="value2_1" />
            <stage name="stage2" duration="value2_2" />
          </stages>
       </build>
-      <build repo="ruleant/buildtime-trend" job="192.1" result="passed" branch="master" build="192" started_at="2014-07-25T14:03:51Z" ci_platform="travis">
-<stages><stage duration="109" name="install"/><stage duration="5" name="tests"/><stage duration="4" name="coveralls"/></stages></build><build repo="ruleant/buildtime-trend" job="193.1" result="failed" branch="master" build="193" started_at="2014-07-29T16:50:27Z" ci_platform="travis"><stages><stage duration="140" name="install"/><stage duration="4" name="tests"/></stages></build><build repo="ruleant/buildtime-trend" job="194.1" result="passed" branch="master" build="194" started_at="2014-07-30T07:55:16Z" ci_platform="travis"><stages><stage duration="140" name="install"/><stage duration="4" name="tests"/><stage duration="6" name="coveralls"/></stages></build><build repo="ruleant/buildtime-trend" job="195.1" result="passed" branch="master" build="195" started_at="2014-07-30T08:04:41Z" ci_platform="travis"><stages><stage duration="115" name="install"/><stage duration="8" name="tests"/><stage duration="7" name="coveralls"/></stages></build>
     <builds>
 
 # build properties
