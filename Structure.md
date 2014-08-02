@@ -11,7 +11,7 @@ Timestamp file (csv):
     "stage2",timestamp2
     "end",timestamp3
 
-Trend xml file (output of analysis), native mode :
+Trend xml file (output of analysis), `native` mode :
 
     <builds>
       <build
