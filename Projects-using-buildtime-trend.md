@@ -1,3 +1,3 @@
-* [Buildtime trend](http://ruleant.github.io/buildtime-trend) [Trends](http://ruleant.github.io/buildtime-trend/buildtime-trend/)
-* [GetBack GPS](http://ruleant.github.io/getback_gps) [Trends](http://ruleant.github.io/getback_gps/buildtime-trend/)
-* [Weblate](http://weblate.org/) [Trends](https://nijel.github.io/weblate/buildtime-trend/index.html)
+* [Buildtime trend](http://ruleant.github.io/buildtime-trend) [![Buildtime trend](http://img.shields.io/badge/buildtime-trend-blue.svg)](http://ruleant.github.io/buildtime-trend/buildtime-trend/)
+* [GetBack GPS](http://ruleant.github.io/getback_gps) [![Buildtime trend](http://img.shields.io/badge/buildtime-trend-blue.svg)](http://ruleant.github.io/getback_gps/buildtime-trend/)
+* [Weblate](http://weblate.org/) [![Buildtime trend](http://img.shields.io/badge/buildtime-trend-blue.svg)](https://nijel.github.io/weblate/buildtime-trend/)
