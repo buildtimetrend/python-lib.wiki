@@ -7,14 +7,8 @@
 
 Remove `-dev` from version tag
 
-* In buildtimetrend/tools.py
-version = "0.1"
-
-* In buildtimetrend/travis.py
-'user-agent': 'buildtime-trend/0.1-dev'
-
-* In test/tools_test.py:
-self.project_info = {"version": "0.1", "schema_version": "1",
+* In buildtimetrend/settings.py
+VERSION = "0.1"
 
 * In trends/index.html:
 update version at bottom of page
@@ -43,14 +37,8 @@ Remember to create the tag with the release branch as base.
 
 Increment version and add `-dev`
 
-* In buildtimetrend/tools.py
-version = "0.2-dev"
-
-* In buildtimetrend/travis.py
-'user-agent': 'buildtime-trend/0.2-dev'
-
-* In test/tools_test.py:
-self.project_info = {"version": "0.2-dev", "schema_version": "1",
+* In buildtimetrend/settings.py
+VERSION = "0.2-dev"
 
 * In trends/index.html:
 update version at bottom of page
