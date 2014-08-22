@@ -42,82 +42,7 @@ Output of `analysis.sh`, filename : `trends/buildtimes.xml` :
 
 ## Data structures in `keen` mode
 Sent to Keen.io by `analysis.sh`.
-### Event collection `build_stages` :
 
-    {
-        "buildtime_trend": {
-            "project_name": "ruleant/getback_gps",
-            "version": "0.1",
-            "schema_version": "1"
-        },
-        "keen": {
-            "timestamp": "2014-08-01T15:58:37.920Z",
-            "created_at": "2014-08-01T15:58:37.920Z",
-            "id": "53dbb92de8617004ebf77863"
-        },
-        "build": {
-            "repo": "ruleant/getback_gps",
-            "branch": "test_btt_release",
-            "build": "412",
-            "job": "412.2",
-            "result": "passed",
-            "started_at": "2014-08-01T15:52:11Z",
-            "finished_at": "2014-08-01T15:58:35",
-            "duration": 299,
-            "ci_platform": "travis"
-        },
-        "stage": {
-            "name": "test",
-            "finished_at": "2014-08-01T15:58:35",
-            "started_at": "2014-08-01T15:57:36",
-            "duration": 59
-        }
-    }    
-
-### Event collection `builds` :
-
-    {
-        "buildtime_trend": {
-            "project_name": "ruleant/buildtime-trend",
-            "version": "0.1",
-            "schema_version": "1"
-        },
-        "keen": {
-            "timestamp": "2014-08-02T13:58:00.528Z",
-            "created_at": "2014-08-02T13:58:00.528Z",
-            "id": "53dcee6873f4bb3f9d02c519"
-        },
-        "build": {
-            "repo": "ruleant/buildtime-trend",
-            "branch": "master",
-            "build": "196",
-            "job": "196.1",
-            "result": "passed",
-            "started_at": "2014-08-02T13:56:34Z",
-            "duration": 83,
-            "ci_platform": "travis",
-            "stages": [
-                {
-                     "name": "install",
-                     "started_at": "2014-08-02T13:56:36",
-                     "finished_at": "2014-08-02T13:57:53",
-                     "duration": 77
-                },
-                {
-                     "name": "tests",
-                     "started_at": "2014-08-02T13:57:53",
-                     "finished_at": "2014-08-02T13:57:55",
-                     "duration": 2
-                },
-                {
-                     "name": "coveralls",
-                     "started_at": "2014-08-02T13:57:55",
-                     "finished_at": "2014-08-02T13:57:59",
-                     "duration": 4                  
-                 }
-            ]
-        }
-    }    
 
 # Build/job properties
 
@@ -139,10 +64,231 @@ Sent to Keen.io by `analysis.sh`.
 - **buildtool** : make, ant, maven, gradle, ... _(not implemented yet)_
 - **commit** _(not implemented yet)_
 
-
 # Stage properties
 
 - **name** : stage name _(since version 0.1 : native, keen)_
 - **started_at** : timestamp when build started _(since version 0.1 : keen)_
 - **finished_at** : timestamp when build finished _(since version 0.1 : keen)_
 - **duration** : build duration [sec] _(since version 0.1 : keen)_
+
+### Event collection `build_stages` example :
+
+    {
+        "buildtime_trend": {
+            "project_name": "ruleant/getback_gps",
+            "version": "0.2-dev",
+            "schema_version": "2"
+        },
+        "keen": {
+            "timestamp": "2014-08-22T15:01:49.782Z",
+            "created_at": "2014-08-22T15:01:49.782Z",
+            "id": "53f75b5d7d8cb9684aa6a904"
+        },
+        "build": {
+            "result": "passed",
+            "finished_at": {
+                "timestamp": "2014-08-22T15:01:46",
+                "day_of_week_short_en": "Fri",
+                "day_of_month": "22",
+                "day_of_week": "5",
+                "month": "08",
+                "month_full_en": "August",
+                "second": "46",
+                "month_short_en": "Aug",
+                "year": "2014",
+                "hour_24": "15",
+                "hour_12": "03",
+                "day_of_week_full_en": "Friday",
+                "minute": "01",
+                "hour_ampm": "PM"
+            },
+            "repo": "ruleant/getback_gps",
+            "job": "438.2",
+            "build": "438",
+            "branch": "test_travis_cache",
+            "duration": 522,
+            "ci_platform": "travis",
+            "started_at": {
+                "timestamp": "2014-08-22T14:51:15+00:00",
+                "day_of_week_short_en": "Fri",
+                "day_of_month": "22",
+                "day_of_week": "5",
+                "month": "08",
+                "month_full_en": "August",
+                "second": "15",
+                "month_short_en": "Aug",
+                "year": "2014",
+                "hour_24": "14",
+                "hour_12": "02",
+                "day_of_week_full_en": "Friday",
+                "minute": "51",
+                "hour_ampm": "PM"
+            }
+        },
+        "stage": {
+            "name": "update_javadoc",
+            "duration": 31,
+            "finished_at": {
+                "timestamp": "2014-08-22T15:01:46",
+                "day_of_week_short_en": "Fri",
+                "day_of_month": "22",
+                "day_of_week": "5",
+                "month": "08",
+                "month_full_en": "August",
+                "second": "46",
+                "month_short_en": "Aug",
+                "year": "2014",
+                "hour_24": "15",
+                "hour_12": "03",
+                "day_of_week_full_en": "Friday",
+                "minute": "01",
+                "hour_ampm": "PM"
+            },
+            "started_at": {
+                "timestamp": "2014-08-22T15:01:15",
+                "day_of_week_short_en": "Fri",
+                "day_of_month": "22",
+                "day_of_week": "5",
+                "month": "08",
+                "month_full_en": "August",
+                "second": "15",
+                "month_short_en": "Aug",
+                "year": "2014",
+                "hour_24": "15",
+                "hour_12": "03",
+                "day_of_week_full_en": "Friday",
+                "minute": "01",
+                "hour_ampm": "PM"
+            },
+       }
+  }    
+
+### Event collection `builds` example :
+
+    {
+        "buildtime_trend": {
+            "project_name": "ruleant/buildtime-trend",
+            "version": "0.2-dev",
+            "schema_version": "2"
+        },
+        "keen": {
+            "timestamp": "2014-08-22T10:20:15.295Z",
+            "created_at": "2014-08-22T10:20:15.295Z",
+            "id": "53f7195fc9e16340d0eed747"
+        },
+        "build": {
+            "result": "passed",
+            "started_at": {
+                "timestamp": "2014-08-22T10:17:44+00:00",
+                "day_of_week_short_en": "Fri",
+                "day_of_month": "22",
+                "day_of_week": "5",
+                "month": "08",
+                "month_full_en": "August",
+                "second": "44",
+                "month_short_en": "Aug",
+                "year": "2014",
+                "hour_24": "10",
+                "hour_12": "10",
+                "day_of_week_full_en": "Friday",
+                "minute": "17",
+                "hour_ampm": "AM"
+            },
+            "finished_at": {
+                "timestamp": "2014-08-22T10:20:12",
+                "day_of_week_short_en": "Fri",
+                "day_of_month": "22",
+                "day_of_week": "5",
+                "month": "08",
+                "month_full_en": "August",
+                "second": "12",
+                "month_short_en": "Aug",
+                "year": "2014",
+                "hour_24": "10",
+                "hour_12": "10",
+                "day_of_week_full_en": "Friday",
+                "minute": "20",
+                "hour_ampm": "AM"
+            },
+            "repo": "ruleant/buildtime-trend",
+            "job": "252.1",
+            "build": "252",
+            "branch": "master",
+            "duration": 145,
+            "ci_platform": "travis"
+            "stages": [
+                {
+                    "duration": 136,
+                    "finished_at": {
+                        "timestamp": "2014-08-22T10:20:03",
+                        "day_of_week_short_en": "Fri",
+                        "day_of_month": "22",
+                        "day_of_week": "5",
+                        "month": "08",
+                        "month_full_en": "August",
+                        "second": "03",
+                        "month_short_en": "Aug",
+                        "year": "2014",
+                        "hour_24": "10",
+                        "hour_12": "10",
+                        "day_of_week_full_en": "Friday",
+                        "minute": "20",
+                        "hour_ampm": "AM"
+                    },
+                    "started_at": {
+                        "timestamp": "2014-08-22T10:17:47",
+                        "day_of_week_short_en": "Fri",
+                        "day_of_month": "22",
+                        "day_of_week": "5",
+                        "month": "08",
+                        "month_full_en": "August",
+                        "second": "47",
+                        "month_short_en": "Aug",
+                        "year": "2014",
+                        "hour_24": "10",
+                        "hour_12": "10",
+                        "day_of_week_full_en": "Friday",
+                        "minute": "17",
+                        "hour_ampm": "AM"
+                    },
+                    "name": "install"
+               },
+               {
+                    "duration": 5,
+                    "finished_at": {
+                         "timestamp": "2014-08-22T10:20:08",
+                        "day_of_week_short_en": "Fri",
+                        "day_of_month": "22",
+                        "day_of_week": "5",
+                        "month": "08",
+                        "month_full_en": "August",
+                        "second": "08",
+                        "month_short_en": "Aug",
+                        "year": "2014",
+                        "hour_24": "10",
+                        "hour_12": "10",
+                        "day_of_week_full_en": "Friday",
+                        "minute": "20",
+                        "hour_ampm": "AM"
+                   },
+                   "started_at": {
+                        "timestamp": "2014-08-22T10:20:03",
+                        "day_of_week_short_en": "Fri",
+                        "day_of_month": "22",
+                        "day_of_week": "5",
+                        "month": "08",
+                        "month_full_en": "August",
+                        "second": "03",
+                        "month_short_en": "Aug",
+                        "year": "2014",
+                        "hour_24": "10",
+                        "hour_12": "10",
+                        "day_of_week_full_en": "Friday",
+                        "minute": "20",
+                        "hour_ampm": "AM"
+                    },
+                    "name": "tests"
+                }
+            ],
+        }
+    }        
