@@ -43,6 +43,27 @@ Output of `analysis.sh`, filename : `trends/buildtimes.xml` :
 ## Data structures in `keen` mode
 Sent to Keen.io by `analysis.sh`.
 
+Structure of each eventtype : 
+
+- **buildtime_trend**
+  - **project_name** : project name is the unique identifier for this project, usually the repo name _(since version 0.1 : keen)_
+  - **version** : Buildtime trend version generating the data _(since version 0.1 : keen)_
+  - **schema_version** : Version of the schema structure _(since version 0.1 : keen)_
+- **keen** (added by Keen.io API)
+  - **timestamp** : timestamp, equals to `created_at` if not specified
+  - **created_at** : when the event was created
+  - **id** : unique ID
+
+In case of `builds` event collection, these are added : 
+
+- **build** : see Build/job properties _(since version 0.1 : keen)_
+  - **stages** : list of stages _(since version 0.1 : keen)_
+    - **stage** : see Stage properties _(since version 0.1 : keen)_
+
+In case of `build_stages` event collection, these are added : 
+
+- **build** : see Build/job properties _(since version 0.1 : keen)_
+- **stage** : see Stage properties _(since version 0.1 : keen)_
 
 # Build/job properties
 
@@ -70,6 +91,23 @@ Sent to Keen.io by `analysis.sh`.
 - **started_at** : timestamp when build started _(since version 0.1 : keen)_
 - **finished_at** : timestamp when build finished _(since version 0.1 : keen)_
 - **duration** : build duration [sec] _(since version 0.1 : keen)_
+
+# Timestamp properties
+
+- **timestamp** : iso formatted timestamp _(since version 0.2 : keen)_
+- **year** : Year as 4 digit number _(since version 0.2 : keen)_
+- **month** : Month as 2 digit number, with leading zero (01, 02, ..., 11, 12) _(since version 0.2 : keen)_
+- **month_full_en** : Full name of the month in en_US (Januari, Februari, ...) _(since version 0.2 : keen)_
+- **month_short_en** : Abbreviated name of the month in en_US (Jan, Feb, ...) _(since version 0.2 : keen)_
+- **day_of_month** : Day of the month as 2 digit number, with leading zero (01, 02, ..., 30, 31) _(since version 0.2 : keen)_
+- **day_of_week** : Day of week as a number (0 = Sunday, 1 = Monday, ..., 6 = Saturday) _(since version 0.2 : keen)_
+- **day_of_week_short_en** : Abbreviated name of day of the week in en_US (Mon, Tue, ...) _(since version 0.2 : keen)_
+- **day_of_week_full_en** : Full name of day of the week in en_US (Sunday, Monday, ...) _(since version 0.2 : keen)_
+- **hour_24** : Hour in 24-hour format as 2 digit number, with leading zero (00, 01, ..., 22, 23) _(since version 0.2 : keen)_
+- **hour_12** : Hour in 12-hour format as 2 digit number, with leading zero (01, 02, ..., 11, 12) _(since version 0.2 : keen)_
+- **hour_ampm** : AM/PM _(since version 0.2 : keen)_
+- **minute** : Minute as 2 digit number, with leading zero (00, 01, 02, ..., 58, 59) _(since version 0.2 : keen)_
+- **second** : Second as 2 digit number, with leading zero (00, 01, 02, ..., 58, 59) _(since version 0.2 : keen)_
 
 ### Event collection `build_stages` example :
 
