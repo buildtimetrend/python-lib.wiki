@@ -72,8 +72,8 @@ In case of `build_stages` event collection, these are added :
 - **build** : build id _(since version 0.1 : native, keen)_
 - **job** : job id _(since version 0.1 : native, keen)_
 - **result** : build result : passed, failed _(since version 0.1 : native, keen)_
-- **started_at** : timestamp when build started _(since version 0.1 : native, keen)_
-- **finished_at** : timestamp when build finished _(since version 0.1 : keen)_
+- **started_at** : timestamp when build started, see `Timestamp properties` for structure _(since version 0.1, updated in version 0.2 : native, keen)_
+- **finished_at** : timestamp when build finished, see `Timestamp properties` for structure _(since version 0.1, updated in version 0.2 : keen)_
 - **duration** : build duration [sec] _(since version 0.1 : keen)_
 - **ci_platform** : Continuous integration platform : travis, local, ... _(since version 0.1 : native, keen)_
 
@@ -88,8 +88,8 @@ In case of `build_stages` event collection, these are added :
 # Stage properties
 
 - **name** : stage name _(since version 0.1 : native, keen)_
-- **started_at** : timestamp when build started _(since version 0.1 : keen)_
-- **finished_at** : timestamp when build finished _(since version 0.1 : keen)_
+- **started_at** : timestamp when build started, see `Timestamp properties` for structure _(since version 0.1, updated in version 0.2 : keen)_
+- **finished_at** : timestamp when build finished, see `Timestamp properties` for structure _(since version 0.1, updated in version 0.2 : keen)_
 - **duration** : build duration [sec] _(since version 0.1 : keen)_
 
 # Timestamp properties
