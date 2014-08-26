@@ -47,6 +47,6 @@ VERSION = "0.2-dev"
 
 update version at bottom of page
 
-* Add to ChangeLog : 
+* Add to `ChangeLog` : 
 
 `v0.2 (not released yet)`
