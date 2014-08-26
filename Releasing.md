@@ -3,14 +3,16 @@
 * In README.md (increment version) :
 - update release shield (and adjust download link)
 - update download instructions : `git clone https://github.com/ruleant/buildtime-trend.git --branch v0.1`
-- update travis sample
+- update Travis CI example
 
 Remove `-dev` from version tag
 
-* In buildtimetrend/settings.py
+* In buildtimetrend/__init__.py : 
+
 VERSION = "0.1"
 
-* In trends/index.html:
+* In trends/index.html : 
+
 update version at bottom of page
 
 * In ChangeLog
@@ -37,12 +39,14 @@ Remember to create the tag with the release branch as base.
 
 Increment version and add `-dev`
 
-* In buildtimetrend/settings.py
+* In buildtimetrend/__init__.py : 
+
 VERSION = "0.2-dev"
 
-* In trends/index.html:
+* In trends/index.html : 
+
 update version at bottom of page
 
-* Add to ChangeLog :
+* Add to ChangeLog : 
 
 `v0.2 (not released yet)`
