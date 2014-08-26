@@ -15,7 +15,7 @@ VERSION = "0.1"
 
 update version at bottom of page
 
-* In `ChangeLog`
+* In `ChangeLog` : 
 
 `v0.1 (released on 4Aug2014)` (add release date)
 
