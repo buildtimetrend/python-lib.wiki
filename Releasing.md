@@ -1,6 +1,6 @@
 ## Set release version
 
-* In README.md (increment version) :
+* In `README.md` (increment version) :
 - update release shield (and adjust download link)
 - update download instructions : `git clone https://github.com/ruleant/buildtime-trend.git --branch v0.1`
 - update Travis CI example
