@@ -7,15 +7,15 @@
 
 Remove `-dev` from version tag
 
-* In buildtimetrend/__init__.py : 
+* In `buildtimetrend/__init__.py` : 
 
 VERSION = "0.1"
 
-* In trends/index.html : 
+* In `trends/index.html` : 
 
 update version at bottom of page
 
-* In ChangeLog
+* In `ChangeLog`
 
 `v0.1 (released on 4Aug2014)` (add release date)
 
@@ -39,11 +39,11 @@ Remember to create the tag with the release branch as base.
 
 Increment version and add `-dev`
 
-* In buildtimetrend/__init__.py : 
+* In `buildtimetrend/__init__.py` : 
 
 VERSION = "0.2-dev"
 
-* In trends/index.html : 
+* In `trends/index.html` : 
 
 update version at bottom of page
 
