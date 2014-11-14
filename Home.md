@@ -4,6 +4,7 @@ Click the image for recently generated trends.
 
 # More build stats
 
+* [Trend.png](http://ruleant.github.io/buildtime-trend/buildtime-trend/trend.png) (generated in `native` mode)
 * [scribu](http://scribu.github.io/travis-stats/#ruleant/buildtime-trend)
 
 # Contact
