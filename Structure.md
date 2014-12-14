@@ -1,4 +1,4 @@
-# Scripts
+# Scripts (python-client)
 
 - `init.sh` : sets required variables (logfile name, root-dir, ...)
 - `timestamp.sh` : logs a timestamp (to a file) (combine efforts with https://github.com/travis-ci/travis-build/pull/199 ?)
