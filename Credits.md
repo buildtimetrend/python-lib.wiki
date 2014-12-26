@@ -15,3 +15,4 @@ Thanks to several hosting services :
 * [Scrutinizer CI](https://scrutinizer-ci.com/) : static code analysis, guarding the code quality
 * [Keen.io](https://keen.io/) : for storing, analysing and visualising the build time data
 * [Heroku](https://www.heroku.com/) : hosting Buildtime Trend Service
+* [Shields.io](http://shields.io/) : generates the status badges
