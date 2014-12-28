@@ -18,6 +18,7 @@
 ![Buildtime trend](https://buildtimetrend-service.herokuapp.com/badge/buildtimetrend/python-client/avg/year)
 
 [service](https://github.com/buildtimetrend/service) : [![Build Status](https://travis-ci.org/buildtimetrend/service.svg?branch=master)](https://travis-ci.org/buildtimetrend/service)
+[![Heroku](https://heroku-badge.herokuapp.com/?app=heroku-badge)]
 [![Code Health](https://landscape.io/github/buildtimetrend/service/master/landscape.svg)](https://landscape.io/github/buildtimetrend/service/master)
 [![Scrutinizer Code Quality](https://scrutinizer-ci.com/g/buildtimetrend/service/badges/quality-score.png?b=master)](https://scrutinizer-ci.com/g/buildtimetrend/service/?branch=master)
 ![Buildtime trend](https://buildtimetrend-service.herokuapp.com/badge/buildtimetrend/service/latest)
