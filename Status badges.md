@@ -8,6 +8,15 @@
 ![Buildtime trend](https://buildtimetrend-service.herokuapp.com/badge/buildtimetrend/python-lib/avg/month)
 ![Buildtime trend](https://buildtimetrend-service.herokuapp.com/badge/buildtimetrend/python-lib/avg/year)
 
+![Buildtime trend](https://buildtimetrend-service.herokuapp.com/badge/buildtimetrend/python-lib/jobs/week)
+![Buildtime trend](https://buildtimetrend-service.herokuapp.com/badge/buildtimetrend/python-lib/jobs/month)
+![Buildtime trend](https://buildtimetrend-service.herokuapp.com/badge/buildtimetrend/python-lib/jobs/year)
+
+![Buildtime trend](https://buildtimetrend-service.herokuapp.com/badge/buildtimetrend/python-lib/builds/week)
+![Buildtime trend](https://buildtimetrend-service.herokuapp.com/badge/buildtimetrend/python-lib/builds/month)
+![Buildtime trend](https://buildtimetrend-service.herokuapp.com/badge/buildtimetrend/python-lib/builds/year)
+
+
 [python-client](https://github.com/buildtimetrend/python-client) : [![Build Status](https://travis-ci.org/buildtimetrend/python-client.svg)](https://travis-ci.org/buildtimetrend/python-client)
 [![Code Health](https://landscape.io/github/buildtimetrend/python-client/master/landscape.png)](https://landscape.io/github/buildtimetrend/python-client/master)
 [![Scrutinizer Code Quality](https://scrutinizer-ci.com/g/buildtimetrend/python-client/badges/quality-score.png?b=master)](https://scrutinizer-ci.com/g/buildtimetrend/python-client/?branch=master)
