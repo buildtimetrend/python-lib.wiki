@@ -26,6 +26,14 @@
 ![Buildtime trend](https://buildtimetrend-service.herokuapp.com/badge/buildtimetrend/python-client/avg/month)
 ![Buildtime trend](https://buildtimetrend-service.herokuapp.com/badge/buildtimetrend/python-client/avg/year)
 
+![Buildtime trend](https://buildtimetrend-service.herokuapp.com/badge/buildtimetrend/python-client/jobs/week)
+![Buildtime trend](https://buildtimetrend-service.herokuapp.com/badge/buildtimetrend/python-client/jobs/month)
+![Buildtime trend](https://buildtimetrend-service.herokuapp.com/badge/buildtimetrend/python-client/jobs/year)
+
+![Buildtime trend](https://buildtimetrend-service.herokuapp.com/badge/buildtimetrend/python-client/builds/week)
+![Buildtime trend](https://buildtimetrend-service.herokuapp.com/badge/buildtimetrend/python-client/builds/month)
+![Buildtime trend](https://buildtimetrend-service.herokuapp.com/badge/buildtimetrend/python-client/builds/year)
+
 [service](https://github.com/buildtimetrend/service) : [![Build Status](https://travis-ci.org/buildtimetrend/service.svg?branch=master)](https://travis-ci.org/buildtimetrend/service)
 [![Code Health](https://landscape.io/github/buildtimetrend/service/master/landscape.svg)](https://landscape.io/github/buildtimetrend/service/master)
 [![Scrutinizer Code Quality](https://scrutinizer-ci.com/g/buildtimetrend/service/badges/quality-score.png?b=master)](https://scrutinizer-ci.com/g/buildtimetrend/service/?branch=master)
@@ -34,3 +42,12 @@
 ![Buildtime trend](https://buildtimetrend-service.herokuapp.com/badge/buildtimetrend/service/avg/week)
 ![Buildtime trend](https://buildtimetrend-service.herokuapp.com/badge/buildtimetrend/service/avg/month)
 ![Buildtime trend](https://buildtimetrend-service.herokuapp.com/badge/buildtimetrend/service/avg/year)
+
+
+![Buildtime trend](https://buildtimetrend-service.herokuapp.com/badge/buildtimetrend/service/jobs/week)
+![Buildtime trend](https://buildtimetrend-service.herokuapp.com/badge/buildtimetrend/service/jobs/month)
+![Buildtime trend](https://buildtimetrend-service.herokuapp.com/badge/buildtimetrend/service/jobs/year)
+
+![Buildtime trend](https://buildtimetrend-service.herokuapp.com/badge/buildtimetrend/service/builds/week)
+![Buildtime trend](https://buildtimetrend-service.herokuapp.com/badge/buildtimetrend/service/builds/month)
+![Buildtime trend](https://buildtimetrend-service.herokuapp.com/badge/buildtimetrend/service/builds/year)
