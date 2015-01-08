@@ -37,6 +37,10 @@
 ![Buildtime trend](https://buildtimetrend-service.herokuapp.com/badge/buildtimetrend/python-client/builds/month)
 ![Buildtime trend](https://buildtimetrend-service.herokuapp.com/badge/buildtimetrend/python-client/builds/year)
 
+![Buildtime trend](https://buildtimetrend-service.herokuapp.com/badge/buildtimetrend/python-client/passed/week)
+![Buildtime trend](https://buildtimetrend-service.herokuapp.com/badge/buildtimetrend/python-client/passed/month)
+![Buildtime trend](https://buildtimetrend-service.herokuapp.com/badge/buildtimetrend/python-client/passed/year)
+
 [service](https://github.com/buildtimetrend/service) : [![Build Status](https://travis-ci.org/buildtimetrend/service.svg?branch=master)](https://travis-ci.org/buildtimetrend/service)
 [![Code Health](https://landscape.io/github/buildtimetrend/service/master/landscape.svg)](https://landscape.io/github/buildtimetrend/service/master)
 [![Scrutinizer Code Quality](https://scrutinizer-ci.com/g/buildtimetrend/service/badges/quality-score.png?b=master)](https://scrutinizer-ci.com/g/buildtimetrend/service/?branch=master)
@@ -54,3 +58,7 @@
 ![Buildtime trend](https://buildtimetrend-service.herokuapp.com/badge/buildtimetrend/service/builds/week)
 ![Buildtime trend](https://buildtimetrend-service.herokuapp.com/badge/buildtimetrend/service/builds/month)
 ![Buildtime trend](https://buildtimetrend-service.herokuapp.com/badge/buildtimetrend/service/builds/year)
+
+![Buildtime trend](https://buildtimetrend-service.herokuapp.com/badge/buildtimetrend/service/passed/week)
+![Buildtime trend](https://buildtimetrend-service.herokuapp.com/badge/buildtimetrend/service/passed/month)
+![Buildtime trend](https://buildtimetrend-service.herokuapp.com/badge/buildtimetrend/service/passed/year)
