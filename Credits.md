@@ -1,4 +1,4 @@
-Buildtime trend was created by the efforts of :
+Buildtime Trend was created by the efforts of :
 
 ## Developers
 
