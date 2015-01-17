@@ -4,4 +4,6 @@
 
 ## Install changes from original repo
 
-http://stackoverflow.com/questions/5828324/update-git-submodule
+`git submodule foreach git pull origin master`
+
+More info : http://stackoverflow.com/questions/5828324/update-git-submodule
