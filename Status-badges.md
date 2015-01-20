@@ -1,3 +1,8 @@
+* [python-lib](#python-lib)
+* [python-client](#python-client)
+* [service](#service)
+* [dashboard](#dashboard)
+
 ## [python-lib](https://github.com/buildtimetrend/python-lib)
 [![Build Status](https://travis-ci.org/buildtimetrend/python-lib.svg?branch=master)](https://travis-ci.org/buildtimetrend/python-lib)
 [![Coverage Status](https://coveralls.io/repos/buildtimetrend/python-lib/badge.png?branch=master)](https://coveralls.io/r/buildtimetrend/python-lib?branch=master)
