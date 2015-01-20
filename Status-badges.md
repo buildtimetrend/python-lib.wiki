@@ -68,3 +68,8 @@
 ![Buildtime trend](https://buildtimetrend-service.herokuapp.com/badge/buildtimetrend/service/passed/week)
 ![Buildtime trend](https://buildtimetrend-service.herokuapp.com/badge/buildtimetrend/service/passed/month)
 ![Buildtime trend](https://buildtimetrend-service.herokuapp.com/badge/buildtimetrend/service/passed/year)
+
+## [dashboard](https://github.com/buildtimetrend/dashboard)
+
+[![Codacy Badge](https://www.codacy.com/project/badge/78c7e443c0af4e68b4ecc491b9fd304e)](https://www.codacy.com/public/ruleant/dashboard)
+[![Scrutinizer Code Quality](https://scrutinizer-ci.com/g/buildtimetrend/dashboard/badges/quality-score.png?b=master)](https://scrutinizer-ci.com/g/buildtimetrend/dashboard/?branch=master)
