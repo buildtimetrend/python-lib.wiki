@@ -20,5 +20,6 @@ heroku addons:add newrelic:stark
 
 Set env vars:
 
-`NEW_RELIC_APP_NAME` : 'Buildtime Trend as a Service (dev)'
-`NEW_RELIC_LICENSE_KEY` and `NEW_RELIC_LOG` : 'stdout' are set when enabling the add-on
+- `NEW_RELIC_APP_NAME` : 'Buildtime Trend as a Service (dev)'
+- `NEW_RELIC_LICENSE_KEY` (set when enabling Heroku add-on)
+- `NEW_RELIC_LOG` : 'stdout' (set when enabling Heroku add-on)
