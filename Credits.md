@@ -17,3 +17,4 @@ Thanks to several hosting services :
 * [Heroku](https://www.heroku.com/) : hosting Buildtime Trend Service
 * [Shields.io](http://shields.io/) : generates the status badges
 * [NewRelic](http://newrelic.com/) : monitors BuildtimeTrend as a Service running on Heroku
+* [Codacy](https://www.codacy.com) : static code analysis, guarding the code quality
