@@ -26,12 +26,13 @@ Keen.io
 - `KEEN_READ_KEY`
 - `KEEN_WRITE_KEY`
 
-## Enable and confiugure Heroku add-on:
+## Enable and configure Heroku add-on:
 
 Enable : 
 
 ```bash
 heroku addons:add newrelic:stark --app=APP_NAME
+heroku addons:add papertrail --app=APP_NAME
 ```
 
 Set env vars:
