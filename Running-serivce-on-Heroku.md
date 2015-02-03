@@ -1,5 +1,21 @@
-## Initialise webclient
+## Initialise webservice
 
+```bash
+heroku login
+heroku create
+```
+
+## View current apps
+
+```bash
+heroku apps
+```
+
+## View logs
+
+```bash
+heroku logs --app=APP_NAME
+```
 
 ## Set env vars
 
@@ -15,7 +31,7 @@ Keen.io
 Enable : 
 
 ```bash
-heroku addons:add newrelic:stark
+heroku addons:add newrelic:stark --app=APP_NAME
 ```
 
 Set env vars:
