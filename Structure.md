@@ -41,7 +41,7 @@ Output of `analysis.py`, filename : `trends/buildtimes.xml` :
     <builds>
 
 ## Data structures in `keen` mode
-Sent to Keen.io by `analysis.py` (python-client) or by service.
+Sent to Keen.io by `analysis.py` ([python-client](https://github.com/buildtimetrend/python-client)) or by [Buildtime Trend as a Service](https://github.com/buildtimetrend/service).
 
 Structure of each eventtype : 
 
