@@ -57,16 +57,22 @@ Structure of each eventtype :
   - **created_at** : when the event was created
   - **id** : unique ID
 
-In case of `builds` event collection, these are added : 
+In the `build_jobs` event collection, these are added : 
 
-- **build** : see Build/job properties _(since version 0.1 : keen)_
+- **job** : see Build/job properties _(since version 0.1 : keen, renamed in version 0.2 (previously `build`))_
   - **stages** : list of stages _(since version 0.1 : keen)_
     - **stage** : see Stage properties _(since version 0.1 : keen)_
 
-In case of `build_stages` event collection, these are added : 
+In the `build_stages` event collection, these are added : 
 
-- **build** : see Build/job properties _(since version 0.1 : keen)_
+- **job** : see Build/job properties _(since version 0.1 : keen, renamed in version 0.2 (previously `build`))_
 - **stage** : see Stage properties _(since version 0.1 : keen)_
+
+In the `build_substages` event collection, these are added : 
+
+- **job** : see Build/job properties _(since version 0.1 : keen, renamed in version 0.2 (previously `build`))_
+- **stage** : see Stage properties _(since version 0.1 : keen)_
+
 
 # Build/job properties
 
@@ -75,6 +81,9 @@ In case of `build_stages` event collection, these are added :
 - **build** : build id _(since version 0.1 : native, keen)_
 - **job** : job id _(since version 0.1 : native, keen)_
 - **result** : build result : passed, failed _(since version 0.1 : native, keen)_
+- **worker** : CI worker information _(since version 0.2 : keen)_ : 
+  - **hostname**: worker hostname _(since version 0.2 : keen)_
+  - **os**: worker OS _(since version 0.2 : keen)_
 - **started_at** : timestamp when build started, see `Timestamp properties` for structure _(since version 0.1, updated in version 0.2 : native, keen)_
 - **finished_at** : timestamp when build finished, see `Timestamp properties` for structure _(since version 0.1, updated in version 0.2 : keen)_
 - **duration** : build duration [sec] _(since version 0.1 : keen)_
@@ -117,7 +126,9 @@ In case of `build_stages` event collection, these are added :
     {
         "buildtime_trend": {
             "project_name": "ruleant/getback_gps",
-            "version": "0.2-dev",
+            "client": "buildtimetrend/service",
+            "client_version": "0.2-dev",
+            "lib_version": "0.2-dev",
             "schema_version": "2"
         },
         "keen": {
@@ -125,7 +136,7 @@ In case of `build_stages` event collection, these are added :
             "created_at": "2014-08-22T15:01:49.782Z",
             "id": "53f75b5d7d8cb9684aa6a904"
         },
-        "build": {
+        "job": {
             "result": "passed",
             "finished_at": {
                 "timestamp": "2014-08-22T15:01:46",
@@ -142,6 +153,10 @@ In case of `build_stages` event collection, these are added :
                 "day_of_week_full_en": "Friday",
                 "minute": "01",
                 "hour_ampm": "PM"
+            },
+            "worker": {
+                "hostname": "worker-linux-docker-1bb6ca34.prod.travis-ci.org",
+                "os": "travis-linux-5"
             },
             "repo": "ruleant/getback_gps",
             "job": "438.2",
@@ -204,12 +219,14 @@ In case of `build_stages` event collection, these are added :
        }
   }    
 
-### Event collection `builds` example :
+### Event collection `build_jobs` example :
 
     {
         "buildtime_trend": {
             "project_name": "ruleant/buildtime-trend",
-            "version": "0.2-dev",
+            "client": "buildtimetrend/service",
+            "client_version": "0.2-dev",
+            "lib_version": "0.2-dev",
             "schema_version": "2"
         },
         "keen": {
@@ -217,7 +234,7 @@ In case of `build_stages` event collection, these are added :
             "created_at": "2014-08-22T10:20:15.295Z",
             "id": "53f7195fc9e16340d0eed747"
         },
-        "build": {
+        "job": {
             "result": "passed",
             "started_at": {
                 "timestamp": "2014-08-22T10:17:44+00:00",
@@ -250,6 +267,10 @@ In case of `build_stages` event collection, these are added :
                 "day_of_week_full_en": "Friday",
                 "minute": "20",
                 "hour_ampm": "AM"
+            },
+            "worker": {
+                "hostname": "worker-linux-docker-1bb6ca34.prod.travis-ci.org",
+                "os": "travis-linux-5"
             },
             "repo": "ruleant/buildtime-trend",
             "job": "252.1",
