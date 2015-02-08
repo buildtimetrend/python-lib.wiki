@@ -121,7 +121,7 @@ In the `build_substages` event collection, these are added :
 - **minute** : Minute as 2 digit number, with leading zero (00, 01, 02, ..., 58, 59) _(since version 0.2 : keen)_
 - **second** : Second as 2 digit number, with leading zero (00, 01, 02, ..., 58, 59) _(since version 0.2 : keen)_
 
-### Event collection `build_stages` example :
+### Event collection `build_stages` or `build_substages` example :
 
     {
         "buildtime_trend": {
