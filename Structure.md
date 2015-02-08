@@ -47,7 +47,10 @@ Structure of each eventtype :
 
 - **buildtime_trend**
   - **project_name** : project name is the unique identifier for this project, usually the repo name _(since version 0.1 : keen)_
-  - **version** : Buildtime trend version generating the data _(since version 0.1 : keen)_
+  - ~~**version** : Buildtime trend version generating the data~~ _(since version 0.1 : keen, renamed to `lib_version` in version 0.2)_
+  - **lib_version** : Buildtime trend library version generating the data _(since version 0.2 : keen, renamed from `version`)_
+  - **client_version** : Buildtime trend client version generating the data _(since version 0.2 : keen)_
+  - **client** : Name of Buildtime Trend client generating the data _(since version 0.2 : keen)_
   - **schema_version** : Version of the schema structure _(since version 0.1 : keen)_
 - **keen** (added by Keen.io API)
   - **timestamp** : timestamp, equals to `created_at` if not specified
