@@ -7,6 +7,10 @@
 
 Each script (except `init.sh`) should check if `init.sh` was run.
 
+# Scripts (service)
+
+- `service.py` : powers Buildtime Trend as a Service on Heroku, see [README.md](https://github.com/buildtimetrend/service/blob/master/README.md) for more information.
+
 # Files and data structures
 
 ## Timestamp file
