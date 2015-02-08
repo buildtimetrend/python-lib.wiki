@@ -18,7 +18,7 @@ filename : `timestamps.csv`
     "end",timestamp3
 
 ## Data file in `native` mode
-Output of `analysis.sh`, filename : `trends/buildtimes.xml` :
+Output of `analysis.py`, filename : `trends/buildtimes.xml` :
 
     <builds>
       <build
@@ -41,7 +41,7 @@ Output of `analysis.sh`, filename : `trends/buildtimes.xml` :
     <builds>
 
 ## Data structures in `keen` mode
-Sent to Keen.io by `analysis.sh`.
+Sent to Keen.io by `analysis.py` (python-client) or by service.
 
 Structure of each eventtype : 
 
