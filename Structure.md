@@ -5,7 +5,7 @@
 - `analyse.py` : calculates time spent between timestamps (lxml -> http://lxml.de/tutorial.html)
 - `generate_trend.py` : create a trend from analysis results (current and previous) -> matplotlib : [example](http://matplotlib.org/examples/pylab_examples/stackplot_demo.html), [api doc](http://matplotlib.org/api/pyplot_api.html)
 
-Each script (except `init.sh`) should check if `init.sh` was run.
+Each script (except `init.sh`) checks if `init.sh` was run.
 
 # Scripts (service)
 
