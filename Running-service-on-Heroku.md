@@ -26,7 +26,7 @@ Keen.io
 - `KEEN_READ_KEY`
 - `KEEN_WRITE_KEY`
 
-## Enable and configure Heroku add-on:
+## Enable and configure Heroku add-ons:
 
 Enable : 
 
