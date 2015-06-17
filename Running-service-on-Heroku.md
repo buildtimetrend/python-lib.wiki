@@ -31,6 +31,7 @@ Keen.io
 Enable : 
 
 ```bash
+heroku addons:create cloudamqp --app=APP_NAME
 heroku addons:add newrelic:stark --app=APP_NAME
 heroku addons:add papertrail --app=APP_NAME
 ```
