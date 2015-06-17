@@ -38,6 +38,7 @@ heroku addons:add papertrail --app=APP_NAME
 
 Set env vars:
 
+- `CLOUDAMQP_URL` : 'amqp://user:password@hostname' (set when installing cloudamqp instance)
 - `NEW_RELIC_APP_NAME` : 'Buildtime Trend as a Service (dev)'
 - `NEW_RELIC_LICENSE_KEY` (set when enabling Heroku add-on)
 - `NEW_RELIC_LOG` : 'stdout' (set when enabling Heroku add-on)
