@@ -10,5 +10,6 @@
 
 # RabbitMQ management
 
-Management interface available on http://localhost:15672
+Management interface available on [http://localhost:15672]
+
 Or using commandline `rabbitmqctl`
