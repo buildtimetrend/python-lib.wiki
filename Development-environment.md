@@ -6,7 +6,7 @@
 ## Run instances
 
     python service.py
-    celery worker -A tasks -l INFO
+    utils/start_worker.sh
 
 # RabbitMQ management
 
