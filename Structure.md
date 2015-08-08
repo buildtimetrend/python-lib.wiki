@@ -92,6 +92,11 @@ In the `build_substages` event collection, these are added :
 - **finished_at** : timestamp when build finished, see `Timestamp properties` for structure _(since version 0.1, updated in version 0.2 : keen)_
 - **duration** : build duration [sec] _(since version 0.1 : keen)_
 - **ci_platform** : Continuous integration platform : travis, local, ... _(since version 0.1 : native, keen)_
+- **build_trigger** : what triggered the build : push, pull_request _(since version 0.3 : keen)_
+- **pull_request** : pull request information _(since version 0.3 : keen)_
+  - **is_pull_request** : true, false _(since version 0.3 : keen)_
+  - **title** : Pull request title _(since version 0.3 : keen)_
+  - **number** : Pull request number _(since version 0.3 : keen)_
 
 ## Future build properties :
 
