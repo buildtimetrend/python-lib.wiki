@@ -6,4 +6,4 @@ Do you want to help make Buildtime Trend even better? There are several ways you
 
 - Do you want to help in another way, making promotion, user support, ... feel free to contact us.
 
-- You can also support the project by making a donation. They will help pay for the hosting and support further development.
+- You can also support the project by making a [donation](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=LG9M6QTBS9LKL). They will help pay for the hosting and support further development.
