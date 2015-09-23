@@ -1,12 +1,12 @@
+- analyse data to find trends and issue notifications when a build doesn't fit with a trend, or if a trend is changed, like a jump in buildtime. Preferably looking for a culprit build stage that took longer than before.
+- get more detailed timing data by supporting custom timing tags.
 - improvements to the dashboard :
-  - more and more comprehensive charts displaying multiple levels of data (fe. build job duration with bars colourcoded by branchname) : issue [#105](https://github.com/buildtimetrend/python-lib/issues/105), [#80](https://github.com/buildtimetrend/python-lib/issues/80), [#45](https://github.com/buildtimetrend/python-lib/issues/45), ...
+  - more and more comprehensive charts displaying multiple levels of data (fe. build job duration with bars colourcoded by branchname) : issue [#105](https://github.com/buildtimetrend/python-lib/issues/105), [#80](https://github.com/buildtimetrend/python-lib/issues/80), [#45](https://github.com/buildtimetrend/python-lib/issues/45), [#38](https://github.com/buildtimetrend/python-lib/issues/38)...
   - improve filtering
     - [filter on build properties](https://github.com/buildtimetrend/python-lib/issues/103)
     - [custom time interval](https://github.com/buildtimetrend/python-lib/issues/112)
   - make it easier to see properties (build id, branch, build matrix, ...) of a build job in a chart (issue [#106](https://github.com/buildtimetrend/python-lib/issues/106))
-  - drilling down to the details of a build by automatically setting a filter on another chart
+  - drilling down to the details of a build by automatically setting a filter on another chart: [#48](https://github.com/buildtimetrend/python-lib/issues/48)
   - jump to the culprit build on Travis or the culprit commit on Github
-- get more detailed timing data by supporting custom timing tags.
-- analyse data to find trends and issue notifications when a build doesn't fit with a trend, or if a trend is changed, like a jump in buildtime. Preferably looking for a culprit build stage that took longer than before.
 - support private repos/builds
 - support other build environments like Jenkins, Circle CI, Gitlab, ...
