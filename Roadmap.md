@@ -1,5 +1,6 @@
-- analyse data to find trends and issue notifications when a build doesn't fit with a trend, or if a trend is changed, like a jump in buildtime. Preferably pointing to a culprit build stage that took longer than before.
+- improve analytics to find trends and issue a notification when a build doesn't fit with a trend, or if a trend is changed, like a jump in buildtime. Fe. pointing to a culprit build stage that took longer than before.
 - get more detailed timing data by supporting custom timing tags.
+- support other build environments like Jenkins, Circle CI, Gitlab, ...
 - improvements to the dashboard :
   - more and more comprehensive charts displaying multiple levels of data (fe. build job duration with bars colourcoded by branchname) : issue [#105](https://github.com/buildtimetrend/python-lib/issues/105), [#80](https://github.com/buildtimetrend/python-lib/issues/80), [#45](https://github.com/buildtimetrend/python-lib/issues/45), [#38](https://github.com/buildtimetrend/python-lib/issues/38)...
   - improve filtering
@@ -9,4 +10,3 @@
   - drilling down to the details of a build by automatically setting a filter on another chart: [#48](https://github.com/buildtimetrend/python-lib/issues/48)
   - jump to the culprit build on Travis or the culprit commit on Github
 - support private repos/builds
-- support other build environments like Jenkins, Circle CI, Gitlab, ...
