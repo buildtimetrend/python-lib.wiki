@@ -1,5 +1,5 @@
 - improvements to the dashboard :
-  - more, more comprehensive charts displaying multiple levels of data (fe. build job duration with bars colourcoded by branchname)
+  - more and more comprehensive charts displaying multiple levels of data (fe. build job duration with bars colourcoded by branchname)
   - better filtering (filter on build properties, change time interval)
   - make it easier to see properties (build id, branch, build matrix, ...) of a build job in a chart;
   - drilling down to the details of a build by automatically setting a filter on another chart
