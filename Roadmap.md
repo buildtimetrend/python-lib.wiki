@@ -1,0 +1,10 @@
+- improvements to the dashboard :
+  - more, more comprehensive charts displaying multiple levels of data (fe. build job duration with bars colourcoded by branchname)
+  - better filtering (filter on build properties, change time interval)
+  - make it easier to see properties (build id, branch, build matrix, ...) of a build job in a chart;
+  - drilling down to the details of a build by automatically setting a filter on another chart
+  - jump to the culprit build on Travis or the culprit commit on Github
+- get more detailed timing data by supporting custom timing tags.
+- analyse data to find trends and issue notifications when a build doesn't fit with a trend, or if a trend is changed, like a jump in buildtime. Preferably looking for a culprit build stage that took longer than before.
+- support private repos/builds
+- support other build environments like Jenkins, Circle CI, Gitlab, ...
