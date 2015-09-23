@@ -1,4 +1,4 @@
-- analyse data to find trends and issue notifications when a build doesn't fit with a trend, or if a trend is changed, like a jump in buildtime. Preferably looking for a culprit build stage that took longer than before.
+- analyse data to find trends and issue notifications when a build doesn't fit with a trend, or if a trend is changed, like a jump in buildtime. Preferably pointing to a culprit build stage that took longer than before.
 - get more detailed timing data by supporting custom timing tags.
 - improvements to the dashboard :
   - more and more comprehensive charts displaying multiple levels of data (fe. build job duration with bars colourcoded by branchname) : issue [#105](https://github.com/buildtimetrend/python-lib/issues/105), [#80](https://github.com/buildtimetrend/python-lib/issues/80), [#45](https://github.com/buildtimetrend/python-lib/issues/45), [#38](https://github.com/buildtimetrend/python-lib/issues/38)...
