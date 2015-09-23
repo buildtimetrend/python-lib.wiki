@@ -1,7 +1,9 @@
 - improvements to the dashboard :
-  - more and more comprehensive charts displaying multiple levels of data (fe. build job duration with bars colourcoded by branchname)
-  - better filtering (filter on build properties, change time interval)
-  - make it easier to see properties (build id, branch, build matrix, ...) of a build job in a chart;
+  - more and more comprehensive charts displaying multiple levels of data (fe. build job duration with bars colourcoded by branchname) : issue [#105](https://github.com/buildtimetrend/python-lib/issues/105), [#80](https://github.com/buildtimetrend/python-lib/issues/80), [#45](https://github.com/buildtimetrend/python-lib/issues/45), ...
+  - improve filtering
+    - [filter on build properties](https://github.com/buildtimetrend/python-lib/issues/103)
+    - [custom time interval](https://github.com/buildtimetrend/python-lib/issues/112)
+  - make it easier to see properties (build id, branch, build matrix, ...) of a build job in a chart (issue [#106](https://github.com/buildtimetrend/python-lib/issues/106))
   - drilling down to the details of a build by automatically setting a filter on another chart
   - jump to the culprit build on Travis or the culprit commit on Github
 - get more detailed timing data by supporting custom timing tags.
