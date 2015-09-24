@@ -1,3 +1,8 @@
-* [Buildtime trend](http://ruleant.github.io/buildtime-trend) [![Buildtime trend](http://img.shields.io/badge/buildtime-trend-blue.svg)](http://ruleant.github.io/buildtime-trend/buildtime-trend/)
+## Client
+
+* [Buildtime trend](http://buildtimetrend.github.io/python_client/buildtime-trend) [![Buildtime trend](http://img.shields.io/badge/buildtime-trend-blue.svg)](http://buildtimetrend.github.io/python-client/buildtime-trend/)
 * [GetBack GPS](http://ruleant.github.io/getback_gps) [![Buildtime trend](http://img.shields.io/badge/buildtime-trend-blue.svg)](http://ruleant.github.io/getback_gps/buildtime-trend/)
-* [Weblate](http://weblate.org/) [![Buildtime trend](http://img.shields.io/badge/buildtime-trend-blue.svg)](https://nijel.github.io/weblate/buildtime-trend/)
+
+# Service
+
+* [Buildtime Trend as a Service](http://buildtimetrend.herokuapp.com/dashboard/)
