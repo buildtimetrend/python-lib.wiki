@@ -5,4 +5,4 @@
 
 # Service
 
-* [Buildtime Trend as a Service](http://buildtimetrend.herokuapp.com/dashboard/)
+* Projects using [Buildtime Trend as a Service](http://buildtimetrend.herokuapp.com/dashboard/)
