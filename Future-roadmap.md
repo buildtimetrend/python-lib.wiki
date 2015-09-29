@@ -1,4 +1,4 @@
-- improve analytics to find trends and issue a notification when a build doesn't fit with a trend, or if a trend is changed, like a jump in buildtime. Fe. pointing to a culprit build stage that took longer than before.
+- improve analytics to find trends and issue a notification when a build doesn't fit within a trend, or if a trend is changed, like a jump in buildtime. Fe. pointing to a culprit build stage that took longer than before.
 - get more detailed timing data by supporting custom timing tags.
 - support other build environments like Jenkins, Circle CI, Gitlab, ...
 - improvements to the dashboard :
