@@ -33,3 +33,6 @@ Object C :
     TRAVIS_XCODE_PROJECT
     TRAVIS_XCODE_WORKSPACE
 
+C compiler : 
+
+`CC`
