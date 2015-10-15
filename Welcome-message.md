@@ -1,8 +1,6 @@
 Message used to welcome new users : 
 
 ```
-
-
 Hi there,
 
 Thanks for trying out Buildtime Trend!
