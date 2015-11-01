@@ -94,6 +94,26 @@ In the `build_substages` event collection, these are added :
 - **duration** : build duration [sec] _(since version 0.1 : keen)_
 - **ci_platform** : Continuous integration platform : travis, local, ... _(since version 0.1 : native, keen)_
 - **build_trigger** : what triggered the build : push, pull_request _(since version 0.3 : keen)_
+- **build_matrix** : build matrix parameters _(since version 0.3 : keen)_ : 
+  - **language** : programming language, see [Travis CI documentation](http://docs.travis-ci.com/user/language-specific/) for full list _(since version 0.3 : keen)_
+  - **language_version** : programming language version _(since version 0.3 : keen)_
+  - **language_components** : language components, fe.: android_20 _(since version 0.3 : keen)_
+  - **jdk** : Java JDK version (Java, Android, Groovy, Ruby, Scala), fe. : openjdk7 _(since version 0.3 : keen)_
+  - **ghc** : Haskell compiler _(since version 0.3 : keen)_
+  - **lein** : Lein version (Clojure) _(since version 0.3 : keen)_
+  - **mono** : Mono version (C#, F#, Visual Basic) _(since version 0.3 : keen)_
+  - **node_js** : Node JS version (Javascript) _(since version 0.3 : keen)_
+  - **otp_release** : OTP release version (Erlang) _(since version 0.3 : keen)_
+  - **rvm**: RVM version (Ruby, Objective-C) _(since version 0.3 : keen)_
+  - **gemfile**: Gemfile (Ruby, Objective-C) _(since version 0.3 : keen)_
+  - **os** : Operating system, fe. : linux, OS X _(since version 0.3 : keen)_
+  - **compiler** : Compiler, fe. : clang, gcc _(since version 0.3 : keen)_
+  - **parameters** : extra build matrix environment parameters _(since version 0.3 : keen)_
+  - **xcode_sdk** : Objective-C SDK _(since version 0.3 : keen)_
+  - **xcode_scheme** : Objective-C Scheme _(since version 0.3 : keen)_
+  - **xcode_project** : Objective-C project _(since version 0.3 : keen)_
+  - **xcode_workspace** : Objective-C workspace _(since version 0.3 : keen)_
+  - **summary** : Concatenation of all build matrix parameters into one string _(since version 0.3 : keen)_
 - **pull_request** : pull request information _(since version 0.3 : keen)_
   - **is_pull_request** : true, false _(since version 0.3 : keen)_
   - **title** : Pull request title _(since version 0.3 : keen)_
