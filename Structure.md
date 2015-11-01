@@ -10,6 +10,7 @@ Each script (except `init.sh`) checks if `init.sh` was run.
 # Scripts (service)
 
 - `service.py` : powers Buildtime Trend as a Service on Heroku, see [README.md](https://github.com/buildtimetrend/service/blob/master/README.md) for more information.
+- `utils/start_worker.py` : starts the Celery worker executing jobs on the task queue, see [README.md](https://github.com/buildtimetrend/service/blob/master/README.md) for more information.
 
 # Files and data structures
 
