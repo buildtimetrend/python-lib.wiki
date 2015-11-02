@@ -4,7 +4,7 @@ Buildtime Trend was created by the efforts of :
 
 * [Dieter Adriaenssens](https://github.com/ruleant)
 
-## Acknowledgements
+## Sponsors
 
 ### Special thanks to
 
