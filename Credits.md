@@ -4,11 +4,13 @@ Buildtime Trend was created by the efforts of :
 
 * [Dieter Adriaenssens](https://github.com/ruleant)
 
-# Acknowledgements
+## Acknowledgements
 
 Special thanks to :
 
-* [Keen.io](https://keen.io/) : for storing, analysing and visualising the build time data. They kindly offer a huge discount to host the data, which makes Buildtime Trend as a Service possible.
+* [Keen.io](https://keen.io/) : for storing, analysing and visualising the build time data.
+
+Keen.io kindly offers a huge discount to host the data, which keeps [Buildtime Trend as a Service](https://buildtimetrend.herokuapp.com/) free for small Open Source projects.
 
 Thanks to several other hosting services :
 
