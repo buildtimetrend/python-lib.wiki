@@ -8,7 +8,9 @@ Buildtime Trend was created by the efforts of :
 
 ### Special thanks to
 
-[![Keen.io logo](keen-io-logo.jpg)](https://keen.io/) for storing, analysing and visualising the build time data.
+[![Keen.io logo](keen-io-logo.jpg)](https://keen.io/) 
+
+Keen.io powers the dashboard, by storing, analysing and visualising the build time data.
 
 Keen.io kindly offers a huge discount to host the data, which keeps [Buildtime Trend as a Service](https://buildtimetrend.herokuapp.com/) free for small Open Source projects.
 
