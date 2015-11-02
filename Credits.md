@@ -6,13 +6,13 @@ Buildtime Trend was created by the efforts of :
 
 ## Acknowledgements
 
-Special thanks to :
+### Special thanks to :
 
 * [Keen.io](https://keen.io/) : for storing, analysing and visualising the build time data.
 
 Keen.io kindly offers a huge discount to host the data, which keeps [Buildtime Trend as a Service](https://buildtimetrend.herokuapp.com/) free for small Open Source projects.
 
-Thanks to several other hosting services :
+### Thanks to several other hosting services :
 
 * [Github](https://github.com) : hosts the git repo, wiki, issue tracker and webpage
 * [Travis CI](https://travis-ci.org) : Continuous integration service, building and testing every commit
