@@ -3,15 +3,19 @@
 * In `README.md` (increment version) :
 - update release shield (and adjust download link)
 - update download instructions : `git clone https://github.com/ruleant/buildtime-trend.git --branch v0.1`
-- update Travis CI example
+- update Travis CI example (only for repo `service` and `python-client`)
 
 Remove `-dev` from version tag
 
-* In `buildtimetrend/__init__.py` : 
+* In `buildtimetrend/__init__.py` (only for repo `python-lib`): 
 
 VERSION = "0.1"
 
-* In `trends/index.html` : 
+* Only for repo `dashboard`
+
+  - `index.html`
+  - `stats.html`
+  - `projects.html`
 
 update version at bottom of page
 
