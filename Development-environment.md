@@ -18,9 +18,14 @@ Or using commandline `rabbitmqctl`
 
 ## setup
 
+    apt-get install vagrant ansible
     vagrant box add 'ubuntu/trusty64'
+    vagrant up --provision
 
-The configfile is in `VagrantFile`
+### config files
+
+- `VagrantFile` : the vagrant configfile
+- `provisioning\playbook.yml` : ansible config file
 
 ## start
 
