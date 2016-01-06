@@ -19,7 +19,7 @@ Or using commandline `rabbitmqctl`
 ## setup
 
     apt-get install vagrant ansible
-    vagrant box add 'ubuntu/trusty64'
+    vagrant box add 'ubuntu/vivid64'
     vagrant up --provision
 
 ### config files
