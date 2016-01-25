@@ -44,3 +44,4 @@ Set env vars:
 - `NEW_RELIC_APP_NAME` : 'Buildtime Trend as a Service (dev)'
 - `NEW_RELIC_LICENSE_KEY` (set when enabling Heroku add-on)
 - `NEW_RELIC_LOG` : 'stdout' (set when enabling Heroku add-on)
+- `NEW_RELIC_CONFIG_FILE` : newrelic.ini
