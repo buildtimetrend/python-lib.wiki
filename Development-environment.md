@@ -19,6 +19,7 @@ Or using commandline `rabbitmqctl`
 ## setup
 
     apt-get install vagrant ansible
+    ansible-galaxy install Stouts.rabbitmq
     vagrant box add 'ubuntu/vivid64'
     vagrant up --provision
 
