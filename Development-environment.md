@@ -1,6 +1,6 @@
 # Standalone Dashboard
 
-The dashboard is JavaScript based, so all you need is your favorite browser and text editor.
+The dashboard is JavaScript based, so all you need is your favorite browser and a text editor.
 
 * Install the dashboard project as described in the [README file](https://github.com/buildtimetrend/dashboard#usage)
 * create a `config.js` file in the root of the dashboard project, or download a [working `config.js`](http://buildtimetrend-dev.herokuapp.com/dashboard/buildtimetrend/python-lib/config.js) (with a generated read key) from the development instance of the service.
