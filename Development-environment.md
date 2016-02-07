@@ -1,3 +1,10 @@
+# Standalone Dashboard
+
+* Install it as described in the [README file](https://github.com/buildtimetrend/dashboard#usage)
+* create a `config.js` file in the root of the cloned project, or download a [working `config.js`](http://buildtimetrend-dev.herokuapp.com/dashboard/buildtimetrend/python-lib/config.js) (with a generated read key) from the development instance of the service.
+
+# Buildtime Trend Service
+
 ## Install required services
 
     sudo apt-get install rabbitmq-server
