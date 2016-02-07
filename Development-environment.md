@@ -10,12 +10,15 @@
 
 # RabbitMQ management
 
-Management interface available on [http://localhost:15672](http://localhost:15672) (username : admin, password : admin)
+Use the webbased management interface : 
 
+* Url : [http://localhost:15672](http://localhost:15672)
+* username : admin
+* password : admin
 
-Or using commandline `rabbitmqctl`
+Or use commandline `rabbitmqctl`
 
-# using Vagrant
+# Using Vagrant
 
 ## setup
 
