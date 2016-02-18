@@ -18,6 +18,7 @@ Start vagrant and use the service at : [http://localhost:5000](http://localhost:
 
     apt-get install vagrant ansible
     ansible-galaxy install Stouts.rabbitmq
+    vagrant plugin install vagrant-vbguest
     vagrant box add 'ubuntu/vivid64'
     vagrant up --provision
 
