@@ -10,17 +10,31 @@ The JavaScript and CSS files can be found in the `assets` folder
 
 # Buildtime Trend Service
 
-## Install required services
+## Using Vagrant
 
-    sudo apt-get install rabbitmq-server
-    sudo rabbitmq-plugins enable rabbitmq_management
+Start vagrant and use the service at : [http://localhost:5000](http://localhost:5000)
 
-## Run instances
+### setup
 
-    python service.py
-    utils/start_worker.sh
+    apt-get install vagrant ansible
+    ansible-galaxy install Stouts.rabbitmq
+    vagrant box add 'ubuntu/vivid64'
+    vagrant up --provision
 
-# RabbitMQ management
+#### config files
+
+- `VagrantFile` : the vagrant configfile
+- `provisioning\playbook.yml` : ansible config file
+
+### start
+
+    vagrant up && vagrant ssh
+
+### stop
+
+    vagrant halt
+
+## RabbitMQ management
 
 Use the webbased management interface : 
 
@@ -29,26 +43,3 @@ Use the webbased management interface :
 * password : admin
 
 Or use commandline `rabbitmqctl`
-
-# Using Vagrant
-
-## setup
-
-    apt-get install vagrant ansible
-    ansible-galaxy install Stouts.rabbitmq
-    vagrant box add 'ubuntu/vivid64'
-    vagrant up --provision
-
-### config files
-
-- `VagrantFile` : the vagrant configfile
-- `provisioning\playbook.yml` : ansible config file
-
-## start
-
-    vagrant up
-    vagrant ssh
-
-## stop
-
-    vagrant halt
