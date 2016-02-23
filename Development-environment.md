@@ -17,6 +17,7 @@ Start vagrant and use the service at : [http://localhost:5000](http://localhost:
 ### setup
 
     apt-get install vagrant ansible
+    ansible-galaxy install buildtimetrend.python_deps
     ansible-galaxy install Stouts.rabbitmq
     vagrant plugin install vagrant-vbguest
     vagrant box add 'ubuntu/vivid64'
