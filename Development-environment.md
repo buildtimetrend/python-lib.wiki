@@ -12,7 +12,9 @@ The JavaScript and CSS files can be found in the `assets` folder
 
 ## Using Vagrant
 
-Start vagrant and use the service at : [http://localhost:5000](http://localhost:5000)
+Start vagrant and use the service at : 
+- Python2 : [http://localhost:5002](http://localhost:5002)
+- Python3 : [http://localhost:5003](http://localhost:5003)
 
 ### setup
 
@@ -20,7 +22,7 @@ Start vagrant and use the service at : [http://localhost:5000](http://localhost:
     ansible-galaxy install buildtimetrend.python_deps
     ansible-galaxy install Stouts.rabbitmq
     vagrant plugin install vagrant-vbguest
-    vagrant box add 'ubuntu/vivid64'
+    vagrant box add 'ubuntu/trusty64'
     vagrant up --provision
 
 #### config files
@@ -30,7 +32,19 @@ Start vagrant and use the service at : [http://localhost:5000](http://localhost:
 
 ### start
 
-    vagrant up && vagrant ssh
+    vagrant up
+
+This will start `python2` and `python3` instances, if you want to start a specific box, specify the box name with an extra parameter : 
+
+    vagrant up python2
+
+### ssh
+
+    vagrant ssh
+
+By default, this will ssh into box `python3`, if you want a different box, specify the box name as extra parameter : 
+
+    vagrant ssh python2
 
 ### stop
 
@@ -40,7 +54,9 @@ Start vagrant and use the service at : [http://localhost:5000](http://localhost:
 
 Use the webbased management interface : 
 
-* Url : [http://localhost:15672](http://localhost:15672)
+* Url : 
+  - Python2 : [http://localhost:15672](http://localhost:15672)
+  - Python3 : [http://localhost:15673](http://localhost:15673)
 * username : admin
 * password : admin
 
