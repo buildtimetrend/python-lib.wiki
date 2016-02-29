@@ -8,15 +8,9 @@ The dashboard is JavaScript based, so all you need is your favorite browser and 
 
 The JavaScript and CSS files can be found in the `assets` folder
 
-# Buildtime Trend Service
+# Using Vagrant
 
-## Using Vagrant
-
-[Start vagrant](#start) and use the service at : 
-- Python2 : [http://localhost:5002](http://localhost:5002)
-- Python3 : [http://localhost:5003](http://localhost:5003)
-
-### setup
+## setup
 
     apt-get install vagrant ansible
     ansible-galaxy install buildtimetrend.python_deps
@@ -29,6 +23,12 @@ The JavaScript and CSS files can be found in the `assets` folder
 
 - `VagrantFile` : the vagrant configfile
 - `provisioning\playbook.yml` : ansible config file
+
+# Buildtime Trend Service
+
+[Start vagrant](#start) and use the service at : 
+- Python2 : [http://localhost:5002](http://localhost:5002)
+- Python3 : [http://localhost:5003](http://localhost:5003)
 
 ### start
 
@@ -61,3 +61,25 @@ Use the webbased management interface :
 * password : admin
 
 Or use commandline `rabbitmqctl`
+
+# Buildtime Trend Library
+
+### start
+
+    vagrant up && vagrant ssh
+
+### run the unit tests
+
+    cd /vagrant
+
+run the python2 tests
+
+    nosetests
+
+or run the python3 tests
+
+    nosetests3
+
+### stop
+
+    vagrant halt
