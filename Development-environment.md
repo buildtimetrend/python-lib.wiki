@@ -12,7 +12,7 @@ The JavaScript and CSS files can be found in the `assets` folder
 
 ## Using Vagrant
 
-Start vagrant and use the service at : 
+[Start vagrant](#start) and use the service at : 
 - Python2 : [http://localhost:5002](http://localhost:5002)
 - Python3 : [http://localhost:5003](http://localhost:5003)
 
