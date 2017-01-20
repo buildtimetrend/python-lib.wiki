@@ -19,7 +19,7 @@ heroku logs --app=APP_NAME
 
 ## Set env vars
 
-Keen.io
+Keen.io (Visit the [Keen.io](https://keen.io/) website to create an account)
 
 - `KEEN_PROJECT_ID`
 - `KEEN_MASTER_KEY`
