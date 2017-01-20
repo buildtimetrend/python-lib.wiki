@@ -41,7 +41,7 @@ Set env vars:
 - `RABBITMQ_BIGWIG_URL` : 'amqp://user:password@hostname' (set when installing cloudamqp instance)
 - `BTT_AMQP_URL` : 'amqp://user:password@hostname' (assign RABBITMQ_BIGWIG_URL value)
 - `BROKER_POOL_LIMIT` : 1 (use '1' on a free RabbitMQ plan, see [RabbitMQ on Heroku](https://devcenter.heroku.com/articles/cloudamqp#celery))
-- `NEW_RELIC_APP_NAME` : 'Buildtime Trend as a Service (dev)'
+- `NEW_RELIC_APP_NAME` : 'Buildtime Trend as a Service'
 - `NEW_RELIC_LICENSE_KEY` (set when enabling Heroku add-on)
 - `NEW_RELIC_LOG` : 'stdout' (set when enabling Heroku add-on)
 - `NEW_RELIC_CONFIG_FILE` : newrelic.ini
